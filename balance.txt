@@ -1,0 +1,22 @@
+[
+   {
+      "Balance" : 999999999,
+      "CurrencyType" : 2,
+      "Platform" : -1
+   },
+   {
+      "Balance" : 0,
+      "CurrencyType" : 2,
+      "Platform" : 0
+   },
+   {
+      "Balance" : 0,
+      "CurrencyType" : 2,
+      "Platform" : 1
+   },
+   {
+      "Balance" : 0,
+      "CurrencyType" : 2,
+      "Platform" : 2
+   }
+]
